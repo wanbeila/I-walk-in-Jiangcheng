@@ -1,0 +1,32 @@
+{
+	"FileVersion": 5,
+	"EngineAssociation": "5.4",
+	"Category": "Games",
+	"Description": "《我在江城逛逛》- 江城风格开放世界驾驶漫游游戏",
+	"Modules": [
+		{
+			"Name": "IWalkInJiangcheng",
+			"RuntimeType": "Runtime",
+			"LoadingPhase": "Default",
+			"AdditionalDependencies": [
+				"Engine",
+				"PhysXVehicles",
+				"AIModule"
+			]
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "PCG",
+			"Enabled": true
+		},
+		{
+			"Name": "WorldPartition",
+			"Enabled": true
+		},
+		{
+			"Name": "HLOD",
+			"Enabled": true
+		}
+	]
+}
